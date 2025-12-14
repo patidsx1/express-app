@@ -11,10 +11,8 @@ const userSlice=createSlice({
         setAllUsers:(state,action)=>{
             state.users=action.payload;
         },
-
         addUser:(state,action)=>{
             state.users=[...state.users,action.payload]
-
         },
         updateUser:(state,action)=>{
             state.users=state.users.map(u=>u._id===action.payload._id ? action.payload:u)
@@ -24,7 +22,6 @@ const userSlice=createSlice({
         },
         setloading:(state,action)=>{
             state.loading=action.payload;
-
         }
     }
 })
